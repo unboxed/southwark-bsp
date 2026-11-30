@@ -471,7 +471,7 @@ DEPENDENCIES
   notifications-ruby-client
   pg
   pry
-  puma (< 9)
+  puma
   rails (= 8.1.4.1)
   rspec-rails
   rubocop
