@@ -55,9 +55,6 @@ group :test do
   gem 'cucumber-rails', require: false
   gem 'database_cleaner'
   gem 'faker'
-  # multi_test 2.0 removed the shims that stop the Minitest autorun hook
-  # installed by rails/test_help (loaded by cucumber-rails) from running
-  # after cucumber exits, which makes cucumber fail when given CLI arguments
   gem 'multi_test', '~> 1.1'
   gem 'selenium-webdriver'
   gem 'shoulda-matchers'
