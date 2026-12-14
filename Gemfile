@@ -55,6 +55,7 @@ group :test do
   gem 'cucumber-rails', require: false
   gem 'database_cleaner'
   gem 'faker'
+  gem 'multi_test', '~> 1.1'
   gem 'selenium-webdriver'
   gem 'shoulda-matchers'
   gem 'pry'
