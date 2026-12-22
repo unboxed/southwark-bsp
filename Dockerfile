@@ -1,4 +1,4 @@
-FROM ruby:3.3.14-bookworm
+FROM ruby:4.0.10-bookworm
 
 ENV BUNDLE_PATH=/bundle
 
